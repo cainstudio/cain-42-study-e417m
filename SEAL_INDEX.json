@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "e417m-cross-host-memory-rsi-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e417m-cross-host-memory-rsi-2026-11-27/",
+   "decision_id": "fd_3ac1d6df8375428d8467722f",
+   "ip_flagged": 0,
+   "merkle_root": "5ad97bf6436b32cd54797e7bf48ee1c3a47b58a11e37234747e8e0b963b71605",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000559",
+   "seal_number": 559,
+   "sealed_at": "2026-11-27T13:05:15Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e417m-cross-host-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000559",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-27T13:05:15Z",
+  "sealed_merkle_root": "5ad97bf6436b32cd54797e7bf48ee1c3a47b58a11e37234747e8e0b963b71605",
+  "root_matches": true,
+  "study_verdict": "CROSS_HOST_GOVERNED_MEMORY_RSI_SUPPORTED"
+ }
+]
